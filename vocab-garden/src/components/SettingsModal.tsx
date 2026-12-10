@@ -84,8 +84,8 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
             { marginBottom: Math.max(insets.bottom, 12) },
           ]}
           borderRadius={26}
-          borderColor="rgba(253, 224, 71, 0.35)"
-          gradientColors={['rgba(22, 20, 56, 0.96)', 'rgba(10, 13, 34, 0.98)']}
+          borderColor="rgba(109, 40, 217, 0.25)"
+          gradientColors={['rgba(255, 255, 255, 0.98)', 'rgba(248, 250, 252, 0.96)']}
         >
           {/* Header */}
           <View style={styles.header}>
@@ -199,7 +199,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                       styles.pill,
                       active && {
                         borderColor: TWINKLE_THEME.accents.gold,
-                        backgroundColor: 'rgba(253, 224, 71, 0.16)',
+                        backgroundColor: 'rgba(245, 158, 11, 0.16)',
                       },
                     ]}
                   >
@@ -243,7 +243,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
 const styles = StyleSheet.create({
   overlay: {
     flex: 1,
-    backgroundColor: 'rgba(4, 5, 18, 0.78)',
+    backgroundColor: 'rgba(15, 23, 42, 0.45)',
     justifyContent: 'center',
     alignItems: 'center',
     padding: 18,
@@ -260,7 +260,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingBottom: 12,
     borderBottomWidth: 1,
-    borderBottomColor: 'rgba(255, 255, 255, 0.1)',
+    borderBottomColor: 'rgba(15, 23, 42, 0.10)',
     marginBottom: 8,
   },
   headerTitleWrap: {
@@ -277,7 +277,7 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: 'rgba(255, 255, 255, 0.08)',
+    backgroundColor: 'rgba(15, 23, 42, 0.06)',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -302,9 +302,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 10,
     borderRadius: 14,
-    backgroundColor: 'rgba(255, 255, 255, 0.06)',
+    backgroundColor: 'rgba(15, 23, 42, 0.04)',
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.12)',
+    borderColor: 'rgba(15, 23, 42, 0.12)',
   },
   navText: {
     color: TWINKLE_THEME.text.primary,
@@ -319,9 +319,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 10,
     borderRadius: 14,
-    backgroundColor: 'rgba(52, 211, 153, 0.12)',
+    backgroundColor: 'rgba(4, 120, 87, 0.10)',
     borderWidth: 1,
-    borderColor: 'rgba(52, 211, 153, 0.35)',
+    borderColor: 'rgba(4, 120, 87, 0.30)',
   },
   addRowText: {
     color: TWINKLE_THEME.accents.mint,
@@ -338,8 +338,8 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.14)',
-    backgroundColor: 'rgba(255, 255, 255, 0.05)',
+    borderColor: 'rgba(15, 23, 42, 0.14)',
+    backgroundColor: 'rgba(15, 23, 42, 0.04)',
   },
   pillText: {
     color: TWINKLE_THEME.text.secondary,
@@ -353,9 +353,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 11,
     borderRadius: 14,
-    backgroundColor: 'rgba(56, 189, 248, 0.12)',
+    backgroundColor: 'rgba(3, 105, 161, 0.10)',
     borderWidth: 1,
-    borderColor: 'rgba(56, 189, 248, 0.3)',
+    borderColor: 'rgba(3, 105, 161, 0.28)',
   },
   refBtnText: {
     color: TWINKLE_THEME.accents.cyan,
@@ -370,9 +370,9 @@ const styles = StyleSheet.create({
     marginTop: 18,
     paddingVertical: 10,
     borderRadius: 14,
-    backgroundColor: 'rgba(251, 113, 133, 0.1)',
+    backgroundColor: 'rgba(190, 18, 60, 0.08)',
     borderWidth: 1,
-    borderColor: 'rgba(251, 113, 133, 0.28)',
+    borderColor: 'rgba(190, 18, 60, 0.25)',
   },
   resetText: {
     color: TWINKLE_THEME.accents.rose,

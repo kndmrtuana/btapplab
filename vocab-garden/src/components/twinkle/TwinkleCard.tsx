@@ -90,22 +90,22 @@ export const TwinkleCard: React.FC<TwinkleCardProps> = ({
 const styles = StyleSheet.create({
   wrapper: {
     backgroundColor: TWINKLE_THEME.glass.cardBg,
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: 8 },
-    shadowOpacity: 0.35,
-    shadowRadius: 16,
-    elevation: 6,
+    shadowColor: '#1E1B4B',
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.12,
+    shadowRadius: 14,
+    elevation: 4,
   },
   androidBackdrop: {
-    backgroundColor: 'rgba(14, 17, 44, 0.78)',
+    backgroundColor: 'rgba(255, 255, 255, 0.92)',
   },
   innerSheen: {
     borderTopWidth: 1,
     borderLeftWidth: 1,
-    borderTopColor: 'rgba(253, 224, 71, 0.24)',
-    borderLeftColor: 'rgba(255, 255, 255, 0.16)',
-    borderRightColor: 'rgba(255, 255, 255, 0.04)',
-    borderBottomColor: 'rgba(255, 255, 255, 0.04)',
+    borderTopColor: 'rgba(255, 255, 255, 0.9)',
+    borderLeftColor: 'rgba(255, 255, 255, 0.8)',
+    borderRightColor: 'rgba(15, 23, 42, 0.06)',
+    borderBottomColor: 'rgba(15, 23, 42, 0.08)',
   },
   content: {
     position: 'relative',

@@ -200,7 +200,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
               borderColor={active ? item.color : TWINKLE_THEME.glass.borderSoft}
               style={[
                 styles.modeCard,
-                active && { backgroundColor: 'rgba(255, 255, 255, 0.1)' },
+                active && { backgroundColor: 'rgba(255, 255, 255, 0.98)' },
               ]}
             >
               <View style={styles.modeRow}>
@@ -246,7 +246,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
       >
         <TwinkleCard
           gradientColors={TWINKLE_THEME.glass.heroGradient}
-          borderColor="rgba(253, 224, 71, 0.4)"
+          borderColor="rgba(180, 83, 9, 0.28)"
           borderRadius={28}
           style={styles.summaryCard}
         >
@@ -344,7 +344,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
           </Text>
           <View style={styles.quizTrack}>
             <LinearGradient
-              colors={['#FDE047', '#C084FC']}
+              colors={['#D97706', '#7C3AED']}
               start={{ x: 0, y: 0 }}
               end={{ x: 1, y: 0 }}
               style={[styles.quizFill, { width: `${progressPct}%` }]}
@@ -407,14 +407,14 @@ export const QuizView: React.FC<QuizViewProps> = ({
           const showResult = selectedOption !== null;
 
           let borderColor = TWINKLE_THEME.glass.borderSoft;
-          let bgColor = 'rgba(255, 255, 255, 0.05)';
+          let bgColor = 'rgba(255, 255, 255, 0.88)';
           if (showResult) {
             if (isCorrect) {
               borderColor = TWINKLE_THEME.accents.mint;
-              bgColor = 'rgba(52, 211, 153, 0.22)';
+              bgColor = 'rgba(16, 185, 129, 0.18)';
             } else if (isSelected && !isCorrect) {
               borderColor = TWINKLE_THEME.accents.rose;
-              bgColor = 'rgba(251, 113, 133, 0.22)';
+              bgColor = 'rgba(244, 63, 94, 0.16)';
             }
           }
 
@@ -515,9 +515,9 @@ const styles = StyleSheet.create({
     width: 56,
     height: 56,
     borderRadius: 28,
-    backgroundColor: 'rgba(253, 224, 71, 0.16)',
+    backgroundColor: 'rgba(245, 158, 11, 0.14)',
     borderWidth: 1,
-    borderColor: 'rgba(253, 224, 71, 0.45)',
+    borderColor: 'rgba(180, 83, 9, 0.30)',
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 12,
@@ -553,8 +553,8 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.14)',
-    backgroundColor: 'rgba(255, 255, 255, 0.05)',
+    borderColor: 'rgba(15, 23, 42, 0.14)',
+    backgroundColor: 'rgba(255, 255, 255, 0.85)',
     alignItems: 'center',
   },
   levelChipText: {
@@ -598,7 +598,9 @@ const styles = StyleSheet.create({
     width: 34,
     height: 34,
     borderRadius: 17,
-    backgroundColor: 'rgba(255, 255, 255, 0.08)',
+    backgroundColor: 'rgba(255, 255, 255, 0.85)',
+    borderWidth: 1,
+    borderColor: 'rgba(15, 23, 42, 0.12)',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -611,7 +613,7 @@ const styles = StyleSheet.create({
   quizTrack: {
     height: 8,
     borderRadius: 4,
-    backgroundColor: 'rgba(255, 255, 255, 0.1)',
+    backgroundColor: 'rgba(15, 23, 42, 0.12)',
     overflow: 'hidden',
   },
   quizFill: {
@@ -676,7 +678,7 @@ const styles = StyleSheet.create({
     width: 40,
     height: 40,
     borderRadius: 20,
-    backgroundColor: 'rgba(253, 224, 71, 0.16)',
+    backgroundColor: 'rgba(180, 83, 9, 0.12)',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -695,7 +697,7 @@ const styles = StyleSheet.create({
     width: 28,
     height: 28,
     borderRadius: 10,
-    backgroundColor: 'rgba(255, 255, 255, 0.1)',
+    backgroundColor: 'rgba(15, 23, 42, 0.08)',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -727,9 +729,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 10,
-    backgroundColor: 'rgba(56, 189, 248, 0.14)',
+    backgroundColor: 'rgba(3, 105, 161, 0.10)',
     borderWidth: 1,
-    borderColor: 'rgba(56, 189, 248, 0.35)',
+    borderColor: 'rgba(3, 105, 161, 0.30)',
   },
   cambridgeMiniText: {
     color: TWINKLE_THEME.accents.cyan,

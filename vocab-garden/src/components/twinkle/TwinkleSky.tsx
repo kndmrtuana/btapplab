@@ -136,7 +136,7 @@ const GiantStarMotif: React.FC<GiantStarMotifProps> = ({
 
 export const TwinkleSky: React.FC = () => {
   const stars = useMemo<StarConfig[]>(() => {
-    const palette = ['#FDE047', '#FFFFFF', '#C084FC', '#38BDF8', '#6EE7B7'];
+    const palette = ['#F59E0B', '#7C3AED', '#0284C7', '#059669', '#DB2777'];
     return Array.from({ length: 34 }, (_, idx) => {
       const seedA = ((idx * 73 + 19) % 97) / 97;
       const seedB = ((idx * 41 + 31) % 89) / 89;
@@ -163,11 +163,11 @@ export const TwinkleSky: React.FC = () => {
         style={StyleSheet.absoluteFill}
       />
 
-      {/* Ambient Star-Shaped Celestial Patterns (replacing circular shapes) */}
+      {/* Ambient Star-Shaped Celestial Patterns */}
       <GiantStarMotif
         size={width * 0.72}
         color={TWINKLE_THEME.sky.nebulaPurple}
-        opacity={0.14}
+        opacity={0.13}
         shape="four"
         rotation={-14}
         style={styles.motifTopRight}
@@ -183,7 +183,7 @@ export const TwinkleSky: React.FC = () => {
       <GiantStarMotif
         size={width * 0.74}
         color={TWINKLE_THEME.sky.nebulaMint}
-        opacity={0.12}
+        opacity={0.11}
         shape="four"
         rotation={10}
         style={styles.motifBottomRight}

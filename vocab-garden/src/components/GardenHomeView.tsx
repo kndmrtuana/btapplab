@@ -53,7 +53,7 @@ export const GardenHomeView: React.FC<GardenHomeViewProps> = ({
       {/* Twinkle Hero Garden Card */}
       <TwinkleCard
         gradientColors={TWINKLE_THEME.glass.heroGradient}
-        borderColor="rgba(253, 224, 71, 0.35)"
+        borderColor="rgba(180, 83, 9, 0.25)"
         borderRadius={26}
         style={styles.heroCard}
       >
@@ -77,7 +77,7 @@ export const GardenHomeView: React.FC<GardenHomeViewProps> = ({
         </View>
         <View style={styles.progressTrack}>
           <LinearGradient
-            colors={['#FDE047', '#34D399', '#38BDF8']}
+            colors={['#D97706', '#059669', '#0284C7']}
             start={{ x: 0, y: 0 }}
             end={{ x: 1, y: 0 }}
             style={[styles.progressFill, { width: `${Math.max(6, goalPct)}%` }]}
@@ -292,9 +292,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 6,
     borderRadius: 14,
-    backgroundColor: 'rgba(56, 189, 248, 0.16)',
+    backgroundColor: 'rgba(3, 105, 161, 0.12)',
     borderWidth: 1,
-    borderColor: 'rgba(56, 189, 248, 0.45)',
+    borderColor: 'rgba(3, 105, 161, 0.35)',
   },
   dewText: {
     color: TWINKLE_THEME.accents.cyan,
@@ -319,7 +319,7 @@ const styles = StyleSheet.create({
   progressTrack: {
     height: 9,
     borderRadius: 5,
-    backgroundColor: 'rgba(255, 255, 255, 0.1)',
+    backgroundColor: 'rgba(15, 23, 42, 0.10)',
     overflow: 'hidden',
     marginBottom: 16,
   },
@@ -333,7 +333,7 @@ const styles = StyleSheet.create({
     justifyContent: 'space-around',
     paddingTop: 12,
     borderTopWidth: 1,
-    borderTopColor: 'rgba(255, 255, 255, 0.08)',
+    borderTopColor: 'rgba(15, 23, 42, 0.10)',
   },
   metricItem: {
     alignItems: 'center',
@@ -351,7 +351,7 @@ const styles = StyleSheet.create({
   metricDivider: {
     width: 1,
     height: 26,
-    backgroundColor: 'rgba(255, 255, 255, 0.1)',
+    backgroundColor: 'rgba(15, 23, 42, 0.12)',
   },
   ctaRow: {
     flexDirection: 'row',
@@ -386,8 +386,8 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.14)',
-    backgroundColor: 'rgba(255, 255, 255, 0.05)',
+    borderColor: 'rgba(15, 23, 42, 0.14)',
+    backgroundColor: 'rgba(15, 23, 42, 0.04)',
     alignItems: 'center',
   },
   levelPillText: {
@@ -485,7 +485,7 @@ const styles = StyleSheet.create({
     width: 34,
     height: 34,
     borderRadius: 17,
-    backgroundColor: 'rgba(253, 224, 71, 0.14)',
+    backgroundColor: 'rgba(180, 83, 9, 0.12)',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -493,9 +493,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 8,
     paddingVertical: 5,
     borderRadius: 10,
-    backgroundColor: 'rgba(56, 189, 248, 0.14)',
+    backgroundColor: 'rgba(3, 105, 161, 0.10)',
     borderWidth: 1,
-    borderColor: 'rgba(56, 189, 248, 0.35)',
+    borderColor: 'rgba(3, 105, 161, 0.30)',
   },
   cambridgeMiniText: {
     color: TWINKLE_THEME.accents.cyan,
@@ -512,7 +512,7 @@ const styles = StyleSheet.create({
   examplesPreview: {
     gap: 8,
     borderTopWidth: 1,
-    borderTopColor: 'rgba(255, 255, 255, 0.08)',
+    borderTopColor: 'rgba(15, 23, 42, 0.10)',
     paddingTop: 10,
   },
   exampleLine: {

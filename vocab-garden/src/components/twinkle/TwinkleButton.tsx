@@ -45,33 +45,35 @@ export const TwinkleButton: React.FC<TwinkleButtonProps> = ({
   const gradientColors: readonly [string, string, ...string[]] = (() => {
     switch (variant) {
       case 'gold':
-        return ['#F59E0B', '#D97706'];
+        return ['#D97706', '#B45309'];
       case 'mint':
-        return ['#10B981', '#059669'];
+        return ['#059669', '#047857'];
       case 'lavender':
-        return ['#8B5CF6', '#6366F1'];
+        return ['#7C3AED', '#5B21B6'];
       case 'danger':
-        return ['rgba(239, 68, 68, 0.45)', 'rgba(185, 28, 28, 0.28)'];
+        return ['#E11D48', '#BE123C'];
       case 'glass':
       default:
-        return ['rgba(255, 255, 255, 0.16)', 'rgba(255, 255, 255, 0.05)'];
+        return ['rgba(255, 255, 255, 0.96)', 'rgba(241, 245, 249, 0.92)'];
     }
   })();
 
   const borderColor = (() => {
     switch (variant) {
       case 'gold':
-        return 'rgba(253, 224, 71, 0.7)';
+        return '#B45309';
       case 'mint':
-        return 'rgba(52, 211, 153, 0.7)';
+        return '#047857';
       case 'lavender':
-        return 'rgba(192, 132, 252, 0.65)';
+        return '#5B21B6';
       case 'danger':
-        return 'rgba(251, 113, 133, 0.55)';
+        return '#BE123C';
       default:
         return TWINKLE_THEME.glass.borderSoft;
     }
   })();
+
+  const isLightGlass = variant === 'glass';
 
   const sizing = {
     small: { pv: 8, ph: 14, fs: 13, br: 14 },
@@ -108,11 +110,23 @@ export const TwinkleButton: React.FC<TwinkleButtonProps> = ({
         ]}
       >
         {loading ? (
-          <ActivityIndicator color="#fff" size="small" />
+          <ActivityIndicator
+            color={isLightGlass ? TWINKLE_THEME.text.primary : '#FFFFFF'}
+            size="small"
+          />
         ) : (
           <View style={styles.row}>
             {icon && <View style={styles.icon}>{icon}</View>}
-            <Text style={[styles.text, { fontSize: sizing.fs }, textStyle]}>
+            <Text
+              style={[
+                styles.text,
+                {
+                  fontSize: sizing.fs,
+                  color: isLightGlass ? TWINKLE_THEME.text.primary : '#FFFFFF',
+                },
+                textStyle,
+              ]}
+            >
               {title}
             </Text>
           </View>
@@ -126,11 +140,11 @@ const styles = StyleSheet.create({
   base: {
     borderWidth: 1,
     overflow: 'hidden',
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.25,
+    shadowColor: '#1E1B4B',
+    shadowOffset: { width: 0, height: 3 },
+    shadowOpacity: 0.14,
     shadowRadius: 8,
-    elevation: 4,
+    elevation: 3,
   },
   gradient: {
     alignItems: 'center',

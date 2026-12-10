@@ -206,7 +206,7 @@ export const WordBankView: React.FC<WordBankViewProps> = ({
                     style={[
                       styles.iconBtn,
                       item.isKnown && {
-                        backgroundColor: 'rgba(52, 211, 153, 0.2)',
+                        backgroundColor: 'rgba(4, 120, 87, 0.14)',
                         borderColor: TWINKLE_THEME.accents.mint,
                       },
                     ]}
@@ -304,12 +304,12 @@ const styles = StyleSheet.create({
     paddingVertical: 7,
     borderRadius: 15,
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.14)',
-    backgroundColor: 'rgba(255, 255, 255, 0.05)',
+    borderColor: 'rgba(15, 23, 42, 0.14)',
+    backgroundColor: 'rgba(255, 255, 255, 0.82)',
   },
   chipActive: {
     borderColor: TWINKLE_THEME.accents.gold,
-    backgroundColor: 'rgba(253, 224, 71, 0.16)',
+    backgroundColor: 'rgba(245, 158, 11, 0.18)',
   },
   chipText: {
     color: TWINKLE_THEME.text.secondary,
@@ -373,8 +373,8 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(56, 189, 248, 0.35)',
-    backgroundColor: 'rgba(56, 189, 248, 0.12)',
+    borderColor: 'rgba(3, 105, 161, 0.30)',
+    backgroundColor: 'rgba(3, 105, 161, 0.10)',
   },
   cambridgeChipText: {
     color: TWINKLE_THEME.accents.cyan,
@@ -386,8 +386,8 @@ const styles = StyleSheet.create({
     height: 32,
     borderRadius: 16,
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.12)',
-    backgroundColor: 'rgba(255, 255, 255, 0.06)',
+    borderColor: 'rgba(15, 23, 42, 0.14)',
+    backgroundColor: 'rgba(15, 23, 42, 0.05)',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -395,7 +395,7 @@ const styles = StyleSheet.create({
     marginTop: 10,
     paddingTop: 10,
     borderTopWidth: 1,
-    borderTopColor: 'rgba(255, 255, 255, 0.08)',
+    borderTopColor: 'rgba(15, 23, 42, 0.10)',
   },
   examplesLabel: {
     color: TWINKLE_THEME.accents.lavender,
@@ -450,7 +450,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
     paddingVertical: 8,
     borderRadius: 14,
-    backgroundColor: 'rgba(52, 211, 153, 0.2)',
+    backgroundColor: 'rgba(4, 120, 87, 0.15)',
   },
   emptyAddText: {
     color: TWINKLE_THEME.accents.mint,

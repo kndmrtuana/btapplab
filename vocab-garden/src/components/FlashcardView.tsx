@@ -160,8 +160,8 @@ export const FlashcardView: React.FC<FlashcardViewProps> = ({
               <TwinkleCard
                 style={styles.flashcard}
                 borderRadius={28}
-                borderColor="rgba(253, 224, 71, 0.35)"
-                gradientColors={['rgba(28, 26, 68, 0.85)', 'rgba(14, 18, 44, 0.88)']}
+                borderColor="rgba(180, 83, 9, 0.28)"
+                gradientColors={['rgba(255, 255, 255, 0.98)', 'rgba(245, 243, 255, 0.94)']}
               >
                 <View style={styles.cardTopMeta}>
                   <View
@@ -228,8 +228,8 @@ export const FlashcardView: React.FC<FlashcardViewProps> = ({
               <TwinkleCard
                 style={styles.flashcard}
                 borderRadius={28}
-                borderColor="rgba(52, 211, 153, 0.42)"
-                gradientColors={['rgba(16, 38, 52, 0.90)', 'rgba(18, 20, 50, 0.92)']}
+                borderColor="rgba(4, 120, 87, 0.32)"
+                gradientColors={['rgba(255, 255, 255, 0.98)', 'rgba(236, 253, 245, 0.94)']}
               >
                 <View style={styles.backHeader}>
                   <View>
@@ -323,12 +323,12 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
     borderRadius: 16,
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.14)',
-    backgroundColor: 'rgba(255, 255, 255, 0.05)',
+    borderColor: 'rgba(15, 23, 42, 0.14)',
+    backgroundColor: 'rgba(255, 255, 255, 0.82)',
   },
   filterChipActive: {
     borderColor: TWINKLE_THEME.accents.gold,
-    backgroundColor: 'rgba(253, 224, 71, 0.16)',
+    backgroundColor: 'rgba(245, 158, 11, 0.18)',
   },
   filterText: {
     color: TWINKLE_THEME.text.secondary,
@@ -394,7 +394,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 5,
     borderRadius: 10,
-    backgroundColor: 'rgba(255, 255, 255, 0.08)',
+    backgroundColor: 'rgba(15, 23, 42, 0.06)',
   },
   stageText: {
     color: TWINKLE_THEME.text.secondary,
@@ -426,9 +426,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
     paddingVertical: 9,
     borderRadius: 20,
-    backgroundColor: 'rgba(253, 224, 71, 0.14)',
+    backgroundColor: 'rgba(245, 158, 11, 0.14)',
     borderWidth: 1,
-    borderColor: 'rgba(253, 224, 71, 0.35)',
+    borderColor: 'rgba(180, 83, 9, 0.35)',
   },
   audioLabel: {
     color: TWINKLE_THEME.accents.gold,
@@ -445,7 +445,7 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     alignItems: 'flex-start',
     borderBottomWidth: 1,
-    borderBottomColor: 'rgba(255, 255, 255, 0.1)',
+    borderBottomColor: 'rgba(15, 23, 42, 0.10)',
     paddingBottom: 12,
     marginBottom: 12,
   },
@@ -465,7 +465,7 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 18,
-    backgroundColor: 'rgba(253, 224, 71, 0.15)',
+    backgroundColor: 'rgba(245, 158, 11, 0.14)',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -476,9 +476,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 7,
     borderRadius: 14,
-    backgroundColor: 'rgba(56, 189, 248, 0.14)',
+    backgroundColor: 'rgba(3, 105, 161, 0.10)',
     borderWidth: 1,
-    borderColor: 'rgba(56, 189, 248, 0.35)',
+    borderColor: 'rgba(3, 105, 161, 0.30)',
   },
   cambridgeBadgeText: {
     color: TWINKLE_THEME.accents.cyan,
@@ -491,11 +491,11 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   exampleItem: {
-    backgroundColor: 'rgba(255, 255, 255, 0.05)',
+    backgroundColor: 'rgba(15, 23, 42, 0.04)',
     borderRadius: 14,
     padding: 12,
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.08)',
+    borderColor: 'rgba(15, 23, 42, 0.10)',
   },
   exampleTitleRow: {
     flexDirection: 'row',

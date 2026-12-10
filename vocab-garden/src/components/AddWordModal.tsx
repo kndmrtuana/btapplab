@@ -159,8 +159,8 @@ export const AddWordModal: React.FC<AddWordModalProps> = ({
         <TwinkleCard
           style={styles.modalCard}
           borderRadius={28}
-          borderColor="rgba(253, 224, 71, 0.35)"
-          gradientColors={['rgba(24, 22, 62, 0.94)', 'rgba(12, 16, 40, 0.96)']}
+          borderColor="rgba(109, 40, 217, 0.25)"
+          gradientColors={['rgba(255, 255, 255, 0.98)', 'rgba(248, 250, 252, 0.96)']}
         >
           {/* Header */}
           <View style={styles.header}>
@@ -278,14 +278,14 @@ export const AddWordModal: React.FC<AddWordModalProps> = ({
                       styles.pill,
                       active && {
                         borderColor: TWINKLE_THEME.accents.lavender,
-                        backgroundColor: 'rgba(192, 132, 252, 0.2)',
+                        backgroundColor: 'rgba(109, 40, 217, 0.14)',
                       },
                     ]}
                   >
                     <Text
                       style={[
                         styles.pillText,
-                        active && { color: '#fff', fontWeight: '700' },
+                        active && { color: TWINKLE_THEME.accents.lavender, fontWeight: '700' },
                       ]}
                     >
                       {p.label}
@@ -308,7 +308,7 @@ export const AddWordModal: React.FC<AddWordModalProps> = ({
                       styles.pill,
                       active && {
                         borderColor: cat.color,
-                        backgroundColor: 'rgba(255, 255, 255, 0.14)',
+                        backgroundColor: 'rgba(15, 23, 42, 0.08)',
                       },
                     ]}
                   >
@@ -321,7 +321,7 @@ export const AddWordModal: React.FC<AddWordModalProps> = ({
                     <Text
                       style={[
                         styles.pillText,
-                        active && { color: '#fff', fontWeight: '700' },
+                        active && { color: cat.color, fontWeight: '700' },
                       ]}
                     >
                       {cat.label}
@@ -420,7 +420,7 @@ export const AddWordModal: React.FC<AddWordModalProps> = ({
 const styles = StyleSheet.create({
   overlay: {
     flex: 1,
-    backgroundColor: 'rgba(4, 5, 18, 0.78)',
+    backgroundColor: 'rgba(15, 23, 42, 0.45)',
     justifyContent: 'flex-end',
   },
   modalCard: {
@@ -435,7 +435,7 @@ const styles = StyleSheet.create({
     alignItems: 'flex-start',
     paddingBottom: 12,
     borderBottomWidth: 1,
-    borderBottomColor: 'rgba(255, 255, 255, 0.1)',
+    borderBottomColor: 'rgba(15, 23, 42, 0.10)',
     marginBottom: 8,
   },
   title: {
@@ -453,7 +453,7 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: 'rgba(255, 255, 255, 0.08)',
+    backgroundColor: 'rgba(15, 23, 42, 0.06)',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -477,8 +477,8 @@ const styles = StyleSheet.create({
     paddingVertical: 7,
     borderRadius: 14,
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.14)',
-    backgroundColor: 'rgba(255, 255, 255, 0.05)',
+    borderColor: 'rgba(15, 23, 42, 0.14)',
+    backgroundColor: 'rgba(15, 23, 42, 0.04)',
   },
   pillText: {
     color: TWINKLE_THEME.text.secondary,
@@ -499,9 +499,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 5,
     borderRadius: 12,
-    backgroundColor: 'rgba(253, 224, 71, 0.15)',
+    backgroundColor: 'rgba(245, 158, 11, 0.14)',
     borderWidth: 1,
-    borderColor: 'rgba(253, 224, 71, 0.45)',
+    borderColor: 'rgba(180, 83, 9, 0.35)',
   },
   autoFillText: {
     color: TWINKLE_THEME.accents.gold,
@@ -520,9 +520,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 6,
     borderRadius: 11,
-    backgroundColor: 'rgba(56, 189, 248, 0.12)',
+    backgroundColor: 'rgba(3, 105, 161, 0.10)',
     borderWidth: 1,
-    borderColor: 'rgba(56, 189, 248, 0.3)',
+    borderColor: 'rgba(3, 105, 161, 0.28)',
   },
   cambridgeBtnText: {
     color: TWINKLE_THEME.accents.cyan,
@@ -530,11 +530,11 @@ const styles = StyleSheet.create({
     fontWeight: '700',
   },
   exampleBox: {
-    backgroundColor: 'rgba(255, 255, 255, 0.04)',
+    backgroundColor: 'rgba(15, 23, 42, 0.04)',
     borderRadius: 16,
     padding: 12,
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.09)',
+    borderColor: 'rgba(15, 23, 42, 0.10)',
     marginBottom: 10,
   },
   exampleTag: {
@@ -550,9 +550,9 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 10,
-    backgroundColor: 'rgba(52, 211, 153, 0.08)',
+    backgroundColor: 'rgba(4, 120, 87, 0.08)',
     borderWidth: 1,
-    borderColor: 'rgba(52, 211, 153, 0.25)',
+    borderColor: 'rgba(4, 120, 87, 0.25)',
     borderRadius: 16,
     padding: 12,
     marginTop: 8,

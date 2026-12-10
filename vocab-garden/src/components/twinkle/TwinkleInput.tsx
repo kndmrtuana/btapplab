@@ -46,8 +46,8 @@ export const TwinkleInput: React.FC<TwinkleInputProps> = ({
       <LinearGradient
         colors={
           focused
-            ? ['rgba(253, 224, 71, 0.14)', 'rgba(139, 92, 246, 0.10)']
-            : ['rgba(255, 255, 255, 0.09)', 'rgba(255, 255, 255, 0.03)']
+            ? ['rgba(254, 243, 199, 0.85)', 'rgba(245, 243, 255, 0.95)']
+            : ['rgba(255, 255, 255, 0.96)', 'rgba(248, 250, 252, 0.92)']
         }
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 1 }}
@@ -87,9 +87,9 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     borderRadius: 16,
-    borderWidth: 1,
+    borderWidth: 1.2,
     overflow: 'hidden',
-    backgroundColor: 'rgba(12, 14, 38, 0.55)',
+    backgroundColor: '#FFFFFF',
     paddingHorizontal: 14,
     minHeight: 46,
   },

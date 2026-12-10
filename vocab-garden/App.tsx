@@ -61,7 +61,7 @@ function VocabGardenContent() {
 
   return (
     <View style={styles.container}>
-      <StatusBar style="light" />
+      <StatusBar style="dark" />
       <TwinkleSky />
 
       <View
@@ -106,7 +106,7 @@ function VocabGardenContent() {
                 styles.topNavBtn,
                 activeTab === 'flashcards' && {
                   borderColor: TWINKLE_THEME.accents.lavender,
-                  backgroundColor: 'rgba(192, 132, 252, 0.2)',
+                  backgroundColor: 'rgba(109, 40, 217, 0.14)',
                 },
               ]}
               activeOpacity={0.8}
@@ -141,7 +141,7 @@ function VocabGardenContent() {
                 styles.menuBtn,
                 settingsModalVisible && {
                   borderColor: TWINKLE_THEME.accents.gold,
-                  backgroundColor: 'rgba(253, 224, 71, 0.18)',
+                  backgroundColor: 'rgba(180, 83, 9, 0.14)',
                 },
               ]}
               activeOpacity={0.8}
@@ -284,9 +284,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 8,
     borderRadius: 14,
-    backgroundColor: 'rgba(255, 255, 255, 0.08)',
+    backgroundColor: 'rgba(255, 255, 255, 0.85)',
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.16)',
+    borderColor: 'rgba(15, 23, 42, 0.15)',
   },
   backBtnText: {
     color: TWINKLE_THEME.text.primary,
@@ -300,9 +300,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 8,
     borderRadius: 14,
-    backgroundColor: 'rgba(255, 255, 255, 0.08)',
+    backgroundColor: 'rgba(255, 255, 255, 0.85)',
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.18)',
+    borderColor: 'rgba(15, 23, 42, 0.15)',
   },
   topNavText: {
     color: TWINKLE_THEME.text.primary,
@@ -313,9 +313,9 @@ const styles = StyleSheet.create({
     width: 38,
     height: 36,
     borderRadius: 12,
-    backgroundColor: 'rgba(255, 255, 255, 0.08)',
+    backgroundColor: 'rgba(255, 255, 255, 0.85)',
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.18)',
+    borderColor: 'rgba(15, 23, 42, 0.15)',
     alignItems: 'center',
     justifyContent: 'center',
   },
