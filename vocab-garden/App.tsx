@@ -21,6 +21,7 @@ import { QuizView } from './src/components/QuizView';
 import { WordBankView } from './src/components/WordBankView';
 import { AddWordModal } from './src/components/AddWordModal';
 import { SettingsModal } from './src/components/SettingsModal';
+import { AuthProvider } from './src/context/AuthContext';
 import { useVocab } from './src/hooks/useVocab';
 import { TWINKLE_THEME } from './src/constants/theme';
 import { ActiveTab } from './src/types/vocab';
@@ -239,7 +240,9 @@ function VocabGardenContent() {
 export default function App() {
   return (
     <SafeAreaProvider>
-      <VocabGardenContent />
+      <AuthProvider>
+        <VocabGardenContent />
+      </AuthProvider>
     </SafeAreaProvider>
   );
 }
